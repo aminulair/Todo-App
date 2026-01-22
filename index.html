@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1 class="title">Todo</h1>
+        <p class="subtitle">Simple. Fast. Stored.</p>
+      </header>
+
+      <section class="controls">
+        <input
+          id="todoInput"
+          type="text"
+          placeholder="Write a task and press Enter"
+          autocomplete="off"
+        />
+        <button id="addBtn" type="button">Add</button>
+      </section>
+
+      <section class="list">
+        <ul id="todoList" aria-label="Todo list"></ul>
+      </section>
+
+      <footer class="footer">
+        <small>Saved in your browser (localStorage).</small>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
